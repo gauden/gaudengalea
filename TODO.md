@@ -32,6 +32,12 @@
 - [x] Remove obsolete Lektor files once parity is confirmed.
 - [x] Review changed files for sensitive data and deployment safety.
 
+## Phase 6 - Esbuild Dependabot Remediation (2026-06-15)
+- [x] Confirm the vulnerable `esbuild` version and patched range from the advisory.
+- [x] Apply the narrowest compatible dependency change in npm manifests.
+- [x] Validate `npm audit`, Astro build, and existing Python tests.
+- [x] Record the temporary override approach pending upstream Astro semver widening.
+
 ## Phase 6 - Astro Dependabot Remediation (2026-04-22)
 - [x] Inspect npm manifests for the Astro alert.
 - [x] Apply minimal compatible Astro patch-line upgrade.

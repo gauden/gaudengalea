@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-*.swp
-*.tmp
-.compose.generated.yaml
-
-.DS_Store

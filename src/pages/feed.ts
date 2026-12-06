@@ -7,7 +7,7 @@ export async function GET(context) {
   const items = await getFeedItems();
 
   return rss({
-    title: "gaudengalea.com — All Updates",
+    title: "gauden.net — All Updates",
     description: "Site-wide feed of recent updates",
     site: context.site,
     customData: `<link rel="self" href="${page.toString()}" />`,

@@ -218,6 +218,6 @@ This presentation may be <a href="https://gauden.github.io/slides/pdgn2025/20251
 <img src="./Slide22.jpeg" alt="Invitation to connect with GDC">
 </figure>
 
-- URL: [https://gaudengalea.com/blog/pdgn-diabetes-lecture/](https://gaudengalea.com/blog/pdgn-diabetes-lecture/)
+- URL: [https://gauden.net/blog/pdgn-diabetes-lecture/](https://gauden.net/blog/pdgn-diabetes-lecture/)
 - Email: [contact@gaudengalea.com](mailto\:contact@gaudengalea.com)
 - This presentation is © WHO 2025. Licensed under [CC BY-NCD 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (the Attribution-NonCommercial 4.0 International).

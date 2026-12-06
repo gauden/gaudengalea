@@ -17,7 +17,7 @@ WELL_KNOWN_ROOT = ROOT / ".well-known"
 SECTION_CONFIGS = {
     "blog": {"title": "Blog", "subtitle": "Writings and Speeches"},
     "lab": {"title": "Lab", "subtitle": None},
-    "feed": {"title": "gaudengalea.com — All Updates", "subtitle": "Site-wide feed of recent updates"},
+    "feed": {"title": "gauden.net — All Updates", "subtitle": "Site-wide feed of recent updates"},
 }
 
 

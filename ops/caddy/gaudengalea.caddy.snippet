@@ -1,0 +1,63 @@
+# Caddy site blocks for the blog (gauden.net, formerly gaudengalea.com).
+#
+# This file is documentation of the target server config. It is NOT deployed
+# by CI: it is applied by hand on the server, where these blocks live inline
+# in the root Caddyfile. After editing the Caddyfile there, validate and
+# reload Caddy manually, then update this file to match.
+#
+# - gauden.net is the canonical host and serves the static build.
+# - www.gauden.net, gaudengalea.com and www.gaudengalea.com are permanent,
+#   path-preserving redirects to https://gauden.net.
+# - All hosts sit behind Cloudflare: TLS uses Cloudflare origin certificates
+#   and requires Cloudflare's authenticated-origin-pull client certificate.
+
+gauden.net {
+	tls /etc/caddy/certs/gauden-net-origin.crt /etc/caddy/certs/gauden-net-origin.key {
+		client_auth {
+			mode require_and_verify
+			trust_pool file /etc/caddy/certs/cloudflare-origin-pull-ca.pem
+		}
+	}
+
+	encode zstd gzip
+	root * /data/sites/gaudengalea/current
+	file_server
+
+	log {
+		output file /data/access-gaudengalea.log
+		format json
+	}
+}
+
+www.gauden.net {
+	tls /etc/caddy/certs/gauden-net-origin.crt /etc/caddy/certs/gauden-net-origin.key {
+		client_auth {
+			mode require_and_verify
+			trust_pool file /etc/caddy/certs/cloudflare-origin-pull-ca.pem
+		}
+	}
+
+	redir https://gauden.net{uri} permanent
+}
+
+gaudengalea.com {
+	tls /etc/caddy/certs/gaudengalea-origin.crt /etc/caddy/certs/gaudengalea-origin.key {
+		client_auth {
+			mode require_and_verify
+			trust_pool file /etc/caddy/certs/cloudflare-origin-pull-ca.pem
+		}
+	}
+
+	redir https://gauden.net{uri} permanent
+}
+
+www.gaudengalea.com {
+	tls /etc/caddy/certs/gaudengalea-origin.crt /etc/caddy/certs/gaudengalea-origin.key {
+		client_auth {
+			mode require_and_verify
+			trust_pool file /etc/caddy/certs/cloudflare-origin-pull-ca.pem
+		}
+	}
+
+	redir https://gauden.net{uri} permanent
+}

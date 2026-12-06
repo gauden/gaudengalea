@@ -2,7 +2,7 @@
 
 ### Personal website
 
-[http://www.gaudengalea.com](http://www.gaudengalea.com)
+[https://gauden.net](https://gauden.net)
 
 ## Local development on `ulysses`
 

@@ -310,6 +310,6 @@ This document outlines the content of the presentation, which may be [downloaded
 <img src="./Slide33.jpeg" alt="Thank you slide with contact, licensing, and download details">
 </figure>
 
-- URL: [https://gaudengalea.com/blog/doubting-wisely-lecture](https://gaudengalea.com/blog/doubting-wisely-lecture)
+- URL: [https://gauden.net/blog/doubting-wisely-lecture](https://gauden.net/blog/doubting-wisely-lecture)
 - Email: [contact@gaudengalea.com](mailto\:contact@gaudengalea.com)
 - This presentation is © Gauden Galea 2025. Licensed under CC BY 4.0 (the Creative Commons Attribution Licence).

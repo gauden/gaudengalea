@@ -1,5 +1,13 @@
 # TODO - Astro + Pages CMS Migration
 
+## Security Update - September to December 2026
+- [x] Inspect all open Dependabot alerts, npm audit, and the production workflow.
+- [x] Write and run failing regression checks for the affected dependency versions; capture the existing build as a compatibility baseline (10 failures, esbuild guard passes; 79 pages built).
+- [x] Upgrade affected dependencies and make only required Astro compatibility changes.
+- [x] Verify a clean install, zero npm audit findings, Python tests, and production build compatibility.
+- [x] Review the complete outgoing diff for sensitive values and commit the dependency repairs.
+- [ ] Push to main, verify production deployment and live routes, and confirm Dependabot alert resolution.
+
 ## Phase 1 - Branch Safety and Scaffolding
 - [x] Create feature branch from clean `main` rollback point.
 - [x] Replace legacy TODO with migration-specific phases.

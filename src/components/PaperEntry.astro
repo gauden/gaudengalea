@@ -8,10 +8,7 @@ const Content = paper.Content;
 {
   fromIndex ? (
     <p style="margin-right: 4rem;">
-      <a href={`/pub/${paper.id}/`}>{paper.data.title}</a>
-      {" ("}
-      {formatDate(paper.data.pub_date)}
-      {")"}
+      <a href={`/pub/${paper.id}/`}>{paper.data.title}</a> ({formatDate(paper.data.pub_date)})
     </p>
   ) : (
     <>
